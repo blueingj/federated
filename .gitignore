@@ -1,0 +1,29 @@
+# Data and generated outputs
+archive/Data/
+results/
+preprocessed_data/
+
+# Model checkpoints and large artifacts
+*.pth
+*.pt
+*.ckpt
+*.pcap
+*.pcapng
+*.csv
+*.xlsx
+*.parquet
+*.pdf
+*.docx
+
+# Python cache and local environment
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# IDE / local assistant metadata
+.idea/
+.vscode/
+.claude/
